@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="aosp"
+          fetch="https://android.googlesource.com"
+          sync-c="true"
+          sync-tags="false"
+          review="https://android-review.googlesource.com/"
+          revision="refs/tags/android-17.0.0_r1" />
+  <remote name="clo-la"
+          fetch="https://git.codelinaro.org/clo/la"
+          sync-c="true"
+          sync-tags="false" />
+  <default remote="clo-la" />
+  <include name="system.xml" />
+  <include name="vendor.xml" />
+  <include name="wlan.xml" />
+  <remote name="aospa"
+          fetch="https://github.com/AOSPA"
+          review="gerrit-ssh.aospa.co"
+          revision="calcite" />
+  <remote name="bitbucket"
+          fetch="https://bitbucket.org"
+          revision="calcite" />
+  <remote name="blobs"
+          fetch="https://github.com/ThankYouMario"
+          revision="calcite" />
+  <remote name="blobs-gitlab"
+          fetch="https://gitlab.com/ThankYouMario"
+          revision="calcite" />
+  <remote name="github"
+          fetch="https://github.com" />
+  <remote name="github-ssh"
+          fetch="ssh://git@github.com" />
+  <remote name="gitlab"
+          fetch="https://gitlab.com" />
+  <include name="aosp.xml" />
+  <include name="aospa.xml" />
+  <include name="obsolete.xml" />
+  <include name="opencolor.xml" />
+</manifest>
