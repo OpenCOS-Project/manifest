@@ -15,7 +15,7 @@
   <include name="vendor.xml" />
   <include name="wlan.xml" />
   <remote name="aospa"
-          fetch="https://github.com/AOSPA"
+          fetch="https://github.com"
           review="gerrit-ssh.aospa.co"
           revision="calcite" />
   <remote name="bitbucket"
